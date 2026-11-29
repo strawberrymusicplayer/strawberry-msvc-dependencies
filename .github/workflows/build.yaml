@@ -133,8 +133,8 @@ env:
   libopenmpt_version: '0.8.10'
   libopenmpt_sha256sum: 'ffa62a4ac10e59d6abb59470306f54d6576ea10ac480c5b9d0e793b4d4616eb7'
 
-  libgme_version: '0.6.5'
-  libgme_sha256sum: 'a133f19278222136ba0d8c27b64a07987ba05fec9d2e6d293ccd8cabdd97ddbb'
+  libgme_version: '0.6.6'
+  libgme_sha256sum: 'e24407e28b0f9cff49fe725c9b5f71c0d6afd85176e907a3413188dc8dc142b7'
 
   faad2_version: '2.11.4'
   faad2_sha256sum: '2783ea0f06ccdf553fee6d6558d457e9e1458ec977e306d6d0a1bfed90a8d040'
