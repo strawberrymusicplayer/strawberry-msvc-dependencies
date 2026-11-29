@@ -190,6 +190,9 @@ env:
   kdsingleapplication_version: '1.2.1'
   kdsingleapplication_sha256sum: 'e3254ce9dc5ecf6d61ef83264bc61d486a307f0e3c9ed1bb2176f068cdbcbe09'
 
+  googletest_version: '1.18.0'
+  googletest_sha256sum: '6e3191c1455468b3fc35a417fb565c1c5071aee1b7e7f85e30cf48a98d37d8b5'
+
   qtsparkle_version: '1318e5b065bcd53a11fc5bc5a07498c85d274ee6'
 
   sparsehash_version: '2.0.4'
@@ -3358,6 +3361,34 @@ jobs:
         run: cmake --install .
 
 
+      - name: Download googletest
+        shell: bash
+        working-directory: downloads
+        run: curl ${{env.curl_options}} https://github.com/google/googletest/releases/download/v${{env.googletest_version}}/googletest-${{env.googletest_version}}.tar.gz || curl ${{env.curl_options}} https://packages.strawberrymusicplayer.org/googletest-${{env.googletest_version}}.tar.gz
+
+      - name: Verify googletest
+        shell: bash
+        working-directory: downloads
+        run: echo "${{env.googletest_sha256sum}} *googletest-${{env.googletest_version}}.tar.gz" | sha256sum -c -
+
+      - name: Extract googletest
+        shell: bash
+        working-directory: build
+        run: tar -xf ../downloads/googletest-${{env.googletest_version}}.tar.gz
+
+      - name: Configure googletest
+        working-directory: build/googletest-${{env.googletest_version}}
+        run: cmake --log-level="${{env.cmake_loglevel}}" -S . -B build -G "${{env.cmake_generator}}" -DCMAKE_BUILD_TYPE="${{env.cmake_buildtype}}" -DCMAKE_INSTALL_PREFIX="${{env.prefix_path_backslash}}" -DBUILD_SHARED_LIBS=OFF -Dgtest_force_shared_crt=ON
+
+      - name: Build googletest
+        working-directory: build/googletest-${{env.googletest_version}}/build
+        run: cmake --build .
+
+      - name: Install googletest
+        working-directory: build/googletest-${{env.googletest_version}}/build
+        run: cmake --install .
+
+
       - name: Download sparsehash
         shell: bash
         working-directory: downloads
@@ -3545,6 +3576,7 @@ jobs:
           echo "* Qt ${{env.qt_version}}" >> "${{env.release_notes_file}}"
           echo "* qtsparkle ${{env.qtsparkle_version}}" >> "${{env.release_notes_file}}"
           echo "* KDSingleApplication ${{env.kdsingleapplication_version}}" >> "${{env.release_notes_file}}"
+          echo "* googletest ${{env.googletest_version}}" >> "${{env.release_notes_file}}"
           echo "* sparsehash ${{env.sparsehash_version}}" >> "${{env.release_notes_file}}"
           echo "* pe-parse ${{env.pe_parse_version}}" >> "${{env.release_notes_file}}"
           echo "* pe-util ${{env.pe_util_version}}" >> "${{env.release_notes_file}}"

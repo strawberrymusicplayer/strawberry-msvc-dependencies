@@ -415,6 +415,9 @@ function update_package() {
     "kdsingleapplication")
       package_version_latest=$(latest_github_release "KDAB" "KDSingleApplication")
       ;;
+    "googletest")
+      package_version_latest=$(latest_github_release "google" "googletest")
+      ;;
     "qtsparkle")
       package_version_latest=$(latest_git_commit "https://github.com/jonaski/qtsparkle.git")
       package_git=1
@@ -670,6 +673,7 @@ function package_downloads() {
       echo "qtimageformats_sha256sum https://download.qt.io/official_releases/qt/${v_short}/${v}/submodules/qtimageformats-everywhere-src-${v}.tar.xz"
       ;;
     "kdsingleapplication") echo "kdsingleapplication_sha256sum https://github.com/KDAB/KDSingleApplication/releases/download/v${v}/kdsingleapplication-${v}.tar.gz" ;;
+    "googletest") echo "googletest_sha256sum https://github.com/google/googletest/releases/download/v${v}/googletest-${v}.tar.gz" ;;
     "sparsehash") echo "sparsehash_sha256sum https://github.com/sparsehash/sparsehash/archive/refs/tags/sparsehash-${v}.tar.gz" ;;
     "pe_parse") echo "pe_parse_sha256sum https://github.com/trailofbits/pe-parse/archive/refs/tags/v${v}/pe-parse-${v}.tar.gz" ;;
     # Git repositories don't have checksums.
