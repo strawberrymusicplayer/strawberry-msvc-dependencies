@@ -164,7 +164,7 @@ env:
   fftw_mingw_debug_sha256sum: '2b3a8796b1b0aa19c0fcded8b04a68d3cf4514610588cc7c0214d96d099e6667'
   fftw_mingw_release_sha256sum: 'd77ff70e6785d917a8de1781116e355f0bae140429d86c4c9b29cafbd5e364a5'
 
-  ffmpeg_version: '9.0'
+  ffmpeg_version: '9.1'
 
   chromaprint_version: '1.6.2'
   chromaprint_sha256sum: 'd54ada62c16b2db396d3251ec54fc7a58909c163131a1cfcf7fa6407dbc14360'
