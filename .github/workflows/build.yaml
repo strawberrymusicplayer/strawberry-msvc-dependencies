@@ -22,8 +22,8 @@ env:
   zlib_version: '1.4'
   zlib_sha256sum: '02dd159783677a749c04adbdd02b55b8a2bcc7e054f51b76b549199a916ad584'
 
-  openssl_version: '4.1.0'
-  openssl_sha256sum: '50c17baf54cb008f6ce42d50deb4b28050a1aad711636cabd4b241c7e90cc2fd'
+  openssl_version: '4.1.1'
+  openssl_sha256sum: 'cb6a1080edd2f71fd0cf785d57df479fe67998aa166151f407cb50e50db8fc62'
 
   libpng_version: '1.6.59'
   libpng_sha256sum: 'd80dd2a38a37f803cb9b6ac7b14bd6e74ddc3b654780a8380bdf93523fdb4389'
