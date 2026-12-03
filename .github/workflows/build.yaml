@@ -37,8 +37,8 @@ env:
   bzip2_version: '1.0.8'
   bzip2_sha256sum: 'ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269'
 
-  xz_version: '5.8.4'
-  xz_sha256sum: '4ce24038fd4221e0d13bc1a2de7a4db56e90b92b3bf75321f6c14be73f65de4b'
+  xz_version: '5.8.5'
+  xz_sha256sum: '753b33d20371fc0765e202763ef7771000b255fcb0b73951cf8c2baa86be47d2'
 
   brotli_version: '1.2.1'
   brotli_sha256sum: '98d35d11a78dc453aebb7d10c3748f3f73ff78c8267c0dc697b8631f67bf7e8f'
