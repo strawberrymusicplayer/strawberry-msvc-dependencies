@@ -83,7 +83,7 @@ env:
   libsoup_version: '3.8.1'
   libsoup_sha256sum: '5013dcef9136f6f861e6529fca578af50c1f52a39219027fb5aff652d1371a04'
 
-  glib_networking_version: '1e83088c3aa9ae9ba64554086f781f5a2163e1e4'
+  glib_networking_version: 'f7ebe3ef5e78295bbf62544819e94dbb10aa565f'
 
   freetype_version: '2.15.0'
   freetype_sha256sum: '9186627467a616d9a9e3e574748ac0c45fa77398e6364edef3041a8ba8d92f64'
