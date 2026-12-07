@@ -72,8 +72,8 @@ env:
   orc_version: '0.4.44'
   orc_sha256sum: '4aeb97aea2b58224029dc2b23d7d064cfa990cb4fb8c4da440bcbe9c95bc5d2d'
 
-  sqlite3_version: '3540100'
-  sqlite3_sha256sum: '926ef8d3eab93fbf6e06011901273eec076b25594a4e1cdadd50c987f4f6d64e'
+  sqlite3_version: '3550000'
+  sqlite3_sha256sum: '1d9c4569215c99f8e8e1c4a8aa405a89105de45bb1ce010a6bfba9dfa74049e8'
 
   sqlite3_year: '2026'
 
