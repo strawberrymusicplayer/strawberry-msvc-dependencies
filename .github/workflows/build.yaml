@@ -172,13 +172,13 @@ env:
   libcdio_version: '2.4.0'
   libcdio_sha256sum: '8e6a305f81e45a78b41ce696d34497cc208d97075469d7304c11a6d44bf006ac'
 
-  gstreamer_version: '1.28.9'
-  gstreamer_sha256sum: '6dbf744f583131a34845cc641e803843766a9ba80ce00378a9043fd6d8d5fb38'
-  gst_plugins_base_sha256sum: 'c1fda668b520e6aef763c0eb962c032c9fe52bce322e8b00c69b4e9e847bddc1'
-  gst_plugins_good_sha256sum: 'e518cd97483706a252e95e60312a22d23dec6f5e7673af6f5bde719c3a9ca7f4'
-  gst_plugins_bad_sha256sum: '4a4e0b7bf84f868378c48f143a7ac3a98923b488a5b74f1a35ba46bc3c43f6b1'
-  gst_plugins_ugly_sha256sum: '550a52536962186f5488e06b5c08f31ae0f18400aee32a3385156d31cb4b1189'
-  gst_libav_sha256sum: '4b3df21fa70972a80891d2298cf32c14a62c3db4483d545c7ac018230399186b'
+  gstreamer_version: '1.28.10'
+  gstreamer_sha256sum: '041320e1889a998af84084546dbc4028d977727c4b9e247e67b6716dc0e597f8'
+  gst_plugins_base_sha256sum: 'b8794b37bf24ab961444a32e4584d80718ef46f6172b5894a1cff472703520ab'
+  gst_plugins_good_sha256sum: '1d5b4eadb355abebc73007431040802697331f50800b301369dcdbe1435ecd80'
+  gst_plugins_bad_sha256sum: 'd1f977b31a955f2e4056bf76e4140aedb6514dd4ac6cf827677053b6778b37ae'
+  gst_plugins_ugly_sha256sum: '4805392d6f87d745642ffab4ff65cfbb8fb2b99f973400e3ecea4efb3642f3b0'
+  gst_libav_sha256sum: '0a1988dff6fee52a238544187c58a843091d054b2c93bcb559cb505153930153'
 
   gstreamer_plugins_rs_version: '0.15.4'
 
