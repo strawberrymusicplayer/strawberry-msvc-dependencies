@@ -80,8 +80,8 @@ env:
   glib_version: '2.91.0'
   glib_sha256sum: 'f1bd54b70a58aabd408adf9bb48c5e9e2dfa7894c4c5be26ba508f088a704dcf'
 
-  libsoup_version: '3.8.1'
-  libsoup_sha256sum: '5013dcef9136f6f861e6529fca578af50c1f52a39219027fb5aff652d1371a04'
+  libsoup_version: '3.8.2'
+  libsoup_sha256sum: '9e15633566bf262f052a7cd5b873538df83477b966ac5c7ca9705b2d0bad9570'
 
   glib_networking_version: '1e83088c3aa9ae9ba64554086f781f5a2163e1e4'
 
