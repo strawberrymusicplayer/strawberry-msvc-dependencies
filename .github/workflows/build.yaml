@@ -31,8 +31,8 @@ env:
   libjpeg_turbo_version: '3.2.1'
   libjpeg_turbo_sha256sum: 'c27ad72a68da151177929aa969ae773a2da5ac2af9ce946079314fdac8cece7f'
 
-  pcre2_version: '10.49'
-  pcre2_sha256sum: '53c156e1ba416a20da8e65395daa132da0d80e76910424caca3fcdae7831d384'
+  pcre2_version: '10.50'
+  pcre2_sha256sum: '7fab184d17d8f24f52deb4eb3782af7484541913cbc75295c5d292b1cf9e1a1d'
 
   bzip2_version: '1.0.8'
   bzip2_sha256sum: 'ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269'
