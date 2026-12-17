@@ -28,8 +28,8 @@ env:
   libpng_version: '1.6.59'
   libpng_sha256sum: 'd80dd2a38a37f803cb9b6ac7b14bd6e74ddc3b654780a8380bdf93523fdb4389'
 
-  libjpeg_turbo_version: '3.2.1'
-  libjpeg_turbo_sha256sum: 'c27ad72a68da151177929aa969ae773a2da5ac2af9ce946079314fdac8cece7f'
+  libjpeg_turbo_version: '3.2.2'
+  libjpeg_turbo_sha256sum: '6d47c2b56790451c118a7a5d6a905c7a0f0ca51ba7adeaf5321f576d95ed385a'
 
   pcre2_version: '10.50'
   pcre2_sha256sum: '7fab184d17d8f24f52deb4eb3782af7484541913cbc75295c5d292b1cf9e1a1d'
