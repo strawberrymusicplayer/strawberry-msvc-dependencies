@@ -77,8 +77,8 @@ env:
 
   sqlite3_year: '2026'
 
-  glib_version: '2.91.0'
-  glib_sha256sum: 'f1bd54b70a58aabd408adf9bb48c5e9e2dfa7894c4c5be26ba508f088a704dcf'
+  glib_version: '2.91.1'
+  glib_sha256sum: '11f83dbfc3cad8844e0c00dff2fb011b98209a1289df337eae1b5e0afd68d145'
 
   libsoup_version: '3.8.2'
   libsoup_sha256sum: '9e15633566bf262f052a7cd5b873538df83477b966ac5c7ca9705b2d0bad9570'
