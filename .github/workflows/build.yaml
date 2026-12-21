@@ -58,8 +58,8 @@ env:
   libxml2_version: '2.15.4'
   libxml2_sha256sum: '98087fd181d9070724f3fbc65c7377db03038eb92bd882374daff44940138821'
 
-  nghttp2_version: '1.71.0'
-  nghttp2_sha256sum: 'c0f55121d88650e4b9227aec28cebaf664d2417ca60fe70be0f8d38829f52116'
+  nghttp2_version: '1.72.0'
+  nghttp2_sha256sum: '19c0d906518f5bdd83d15a682380c5feada51af719ba80060d0d8b770ee7ef6e'
 
   dlfcn_version: '1.4.2'
   dlfcn_sha256sum: 'f61a874bc9163ab488accb364fd681d109870c86e8071f4710cbcdcbaf9f2565'
