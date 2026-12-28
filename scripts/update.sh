@@ -321,8 +321,8 @@ function update_package() {
       package_version_latest=$(curl ${curl_options} 'https://gitlab.gnome.org/GNOME/libsoup/tags' | sed -n "s,.*<a [^>]\+>v\?\([0-9]\+\.[0-9]*[02468]\.[0-9]\+\)<.*,\1,p" | sort -V | tail -1)
       ;;
     "glib_networking")
-      package_version_latest=$(latest_git_commit "https://gitlab.gnome.org/GNOME/glib-networking.git")
-      package_git=1
+      # Stay on the current commit until our changes are merged upstream.
+      return 0
       ;;
     "freetype")
       package_version_latest=$(curl ${curl_options} 'https://sourceforge.net/projects/freetype/files/freetype2/' | sed -n 's,.*/projects/.*/\([0-9][^"]*\)/".*,\1,p' | sort -V | tail -1)
