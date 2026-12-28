@@ -145,8 +145,8 @@ env:
   fdk_aac_version: '3.0.0'
   fdk_aac_sha256sum: '70b95857b958fb8f794489307a87845dde4cc1fcea060f3f29f40e4b2fe16c82'
 
-  utfcpp_version: '5.0.1'
-  utfcpp_sha256sum: 'e9f2bf7fa5f6a0729cbdb9084658951a05016962c223924b956b1f0f1f607942'
+  utfcpp_version: '5.0.2'
+  utfcpp_sha256sum: '604220addebc0728d1b63b5c9669a8eaadecfc9a87dd2fb1766d90328cd634e8'
 
   taglib_version: '2.3.2'
   taglib_sha256sum: '3ca2d8afaa7f1cf7f6ed10e511ebc368bfacd6dcaa3dbfa690b89e502e8963dc'
