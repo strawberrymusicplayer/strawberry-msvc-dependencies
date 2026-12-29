@@ -10,8 +10,8 @@ env:
   win_flex_bison_version: '2.5.26'
   win_flex_bison_sha256sum: 'd6b348e63ef2a1101298ace92f70db4ce917af9ac85afd4e822bea9aa7f9e18a'
 
-  pkgconf_version: '3.0.11'
-  pkgconf_sha256sum: 'd2c8a0965d5b80dcc454cc999ad5edb8bfbc4d8e65cde7a6f19a5cb7ecaf3377'
+  pkgconf_version: '3.0.12'
+  pkgconf_sha256sum: 'fb6ec2f65da3a58e855fecea88cf7ec337bb5eab190fb6c367758740aba89308'
 
   proxy_libintl_version: '0.5'
   proxy_libintl_sha256sum: 'f7a1cbd7579baaf575c66f9d99fb6295e9b0684a28b095967cfda17857595303'
