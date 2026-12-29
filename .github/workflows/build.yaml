@@ -91,8 +91,8 @@ env:
   harfbuzz_version: '15.2.0'
   harfbuzz_sha256sum: 'e2ec49090744383cdbe7df808c1cedaafba06a97be8dc4211fe546ba585f12cb'
 
-  jasper_version: '4.3.0'
-  jasper_sha256sum: 'c7f3f2678696fd9479c10ccacc3d8239993a11d9d5e909f9e1b93a20298802f1'
+  jasper_version: '4.3.1'
+  jasper_sha256sum: 'db46f2dd921728a445ecbe278b4e7e4781fd05fded093744474aadb02835f2ec'
 
   tiff_version: '4.7.2'
   tiff_sha256sum: '672bd7d10aee4606171afb864f3570b83340f6a33e2c186dc0512f7145ffdf6a'
